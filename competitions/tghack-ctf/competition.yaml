@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: tghack-ctf
+name: TG:HACK
+country: 'NO'
+organizer:
+  name: TG:Hack
+  website: null
+website: https://tghack.no/
+description: TG:HACK is a capture-the-flag competition organised by TG:Hack. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/288/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 932
+  url: https://ctftime.org/event/932/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TGHACK
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
