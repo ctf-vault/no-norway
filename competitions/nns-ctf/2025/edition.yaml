@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nns-ctf-2025
+competition_id: nns-ctf
+year: 2025
+name: NNS 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-08-29'
+  end: '2025-08-31'
+statistics:
+  participant_count: 65
+  challenge_count: null
+references:
+- title: CTFtime event 2684
+  url: https://ctftime.org/event/2684/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NNS/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
