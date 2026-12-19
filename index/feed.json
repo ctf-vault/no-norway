@@ -2,7 +2,7 @@
   "country": "NO",
   "events": [
     {
-      "id": "nns",
+      "id": "nns-ctf",
       "name": "NNS",
       "organizer": "Norske Nøkkelsnikere",
       "url": "https://nnsc.tf/",
@@ -44,7 +44,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nns/2025",
+          "slug": "competitions/nns-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -85,13 +85,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nns/2026",
+          "slug": "competitions/nns-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "tghack",
+      "id": "tghack-ctf",
       "name": "TG:HACK",
       "organizer": "TG:Hack",
       "url": "https://tghack.no/",
@@ -127,7 +127,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tghack/2020",
+          "slug": "competitions/tghack-ctf/2020",
           "status": "completed"
         }
       }
